@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Site background (#0b0e14) -->
+  <rect width="512" height="512" rx="96" fill="#0b0e14"/>
+  <!-- Empty white outline rectangle -->
+  <rect x="88" y="88" width="336" height="336" rx="44" fill="none" stroke="#ffffff" stroke-width="28"/>
+  <!-- Lowercase 'd' in site cyan accent (#38bdf8) -->
+  <path d="M294 148h42v216h-40v-22c-12 16-30 26-53 26-44 0-77-34-77-83s33-83 77-83c22 0 40 9 51 24v-78zm-44 185c27 0 45-19 45-48s-18-48-45-48-45 19-45 48 18 48 45 48z" fill="#38bdf8"/>
+</svg>
