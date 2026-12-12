@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harbor Design Co. — Precision Instrumentation & Embedded Engineering</title>
-  <meta name="description" content="Hardware engineering, precision analog front-ends, multi-layer PCB design, and automated test & measurement systems." />
+  <title>diehardmetalhead.github.io</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,95 +12,31 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="brand">
+      <a href="#home" class="brand">
         <span class="brand-mark"></span>
         <span>diehardmetalhead</span>
-        <span class="brand-tag">/ lab</span>
       </a>
       <nav class="nav">
-        <a href="#focus">Focus</a>
-        <a href="#projects">Hardware &amp; Firmware</a>
-        <a href="#bench">Lab Bench</a>
-        <a href="#notes">Engineering Notes</a>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#engineering-notes">Engineering Notes</a>
+        <a href="#about">About</a>
         <a href="https://github.com/diehardmetalhead" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section id="home" class="hero">
       <div class="container">
-        <div class="status-pill">
-          <span class="pulse"></span>
-          <span>Harbor Design Co. &bull; Test, Measurement &amp; Custom PCB R&amp;D</span>
-        </div>
-        <h1>First-principles hardware design, microvolt instrumentation, and deterministic embedded firmware.</h1>
+        <span class="eyebrow">00 // Home</span>
+        <h1>Main Headline</h1>
         <p class="lead">
-          Electrical &amp; Electronics Engineer bridging heavy industrial power generation diagnostics (200+ MW utility turbines/generators) with custom low-noise data acquisition hardware, 4-layer KiCad layouts, and bare-metal STM32 firmware.
+          Introductory summary paragraph goes here.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore Hardware Builds</a>
-          <a href="#notes" class="btn btn-secondary">Read Lab Notes</a>
-        </div>
-
-        <div class="metrics-grid">
-          <div class="metric-card">
-            <span class="metric-value">24–32 bit</span>
-            <span class="metric-label">Delta-Sigma AFE &amp; Kelvin Sensing</span>
-          </div>
-          <div class="metric-card">
-            <span class="metric-value">4-Layer</span>
-            <span class="metric-label">Controlled-Impedance &amp; Isolated PCBs</span>
-          </div>
-          <div class="metric-card">
-            <span class="metric-value">Bare-Metal</span>
-            <span class="metric-label">STM32 CMSIS / C++ / Deterministic SPI</span>
-          </div>
-          <div class="metric-card">
-            <span class="metric-value">200+ MW</span>
-            <span class="metric-label">Field Diagnostics &amp; Insulation Testing</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="focus" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">01 // Core Domains</span>
-          <h2>Engineering Architecture</h2>
-        </div>
-        <div class="cards-grid three-col">
-          <article class="card">
-            <div class="card-index">AFE // 01</div>
-            <h3>Precision Analog &amp; Isolation</h3>
-            <p>Low-TCR signal conditioning, ratiometric RTD/thermocouple front-ends, programmable constant-current sinks, and galvanic power/SPI isolation using push-pull transformer drivers.</p>
-            <ul class="tag-list">
-              <li>ADS1262 / MAX31856</li>
-              <li>SN6505B</li>
-              <li>0.1% E96 / Low-Drift</li>
-            </ul>
-          </article>
-          <article class="card">
-            <div class="card-index">PCB // 02</div>
-            <h3>Multi-Layer Layout &amp; DFM</h3>
-            <p>Strict metric KiCad workflows prioritizing solid ground reference planes, Kelvin 4-wire sense routing, guard rings, thermal relief, and panelized SMD-first manufacturing.</p>
-            <ul class="tag-list">
-              <li>KiCad</li>
-              <li>4-Layer Stackups</li>
-              <li>Fusion 360 Enclosures</li>
-            </ul>
-          </article>
-          <article class="card">
-            <div class="card-index">FW // 03</div>
-            <h3>Embedded Systems &amp; DAQ</h3>
-            <p>Non-blocking peripheral drivers, DMA-backed ADC acquisition pipelines, and automated Python/LabVIEW test-bench characterization scripts without black-box bloat.</p>
-            <ul class="tag-list">
-              <li>STM32F4 / F7 / G0</li>
-              <li>C / C++ / CMSIS</li>
-              <li>Python / LabVIEW</li>
-            </ul>
-          </article>
+          <a href="#projects" class="btn btn-primary">Projects</a>
+          <a href="#engineering-notes" class="btn btn-secondary">Engineering Notes</a>
         </div>
       </div>
     </section>
@@ -109,114 +44,67 @@
     <section id="projects" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">02 // Selected Builds</span>
-          <h2>Hardware &amp; Firmware Projects</h2>
+          <span class="eyebrow">01 // Projects</span>
+          <h2>Projects</h2>
         </div>
         <div class="cards-grid two-col">
-          <article class="card project-card">
+          <article class="card">
             <div class="project-top">
-              <span class="badge">PCB &amp; AFE</span>
-              <span class="mono-meta">4-Layer &bull; 50&times;50 mm</span>
+              <span class="badge">Category</span>
+              <span class="mono-meta">Meta / Spec</span>
             </div>
-            <h3>32-Bit ADS1262 Precision ADC Evaluation Carrier</h3>
-            <p>Compact 4-layer instrumentation board featuring differential RC anti-aliasing filters, external precision voltage reference footprint, isolated digital headers, and dedicated test points for noise-floor characterization.</p>
+            <h3>Project Title 01</h3>
+            <p>Project description goes here.</p>
           </article>
 
-          <article class="card project-card">
+          <article class="card">
             <div class="project-top">
-              <span class="badge">Industrial DAQ</span>
-              <span class="mono-meta">Galvanically Isolated</span>
+              <span class="badge">Category</span>
+              <span class="mono-meta">Meta / Spec</span>
             </div>
-            <h3>Multi-Channel Isolated Thermocouple &amp; 4–20 mA DAQ</h3>
-            <p>4-to-8 channel industrial temperature and process acquisition module combining cold-junction compensated front-ends, digital SPI isolators, and low-noise SN6505B isolated rail generation.</p>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="badge">Metrology</span>
-              <span class="mono-meta">4-Wire Kelvin</span>
-            </div>
-            <h3>Micro-Ohmmeter &amp; Programmable Current Sink</h3>
-            <p>Low-resistance measurement front-end and precision electronic load designed to eliminate lead and contact resistance errors during winding, busbar, and shunt verification.</p>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="badge">Firmware</span>
-              <span class="mono-meta">C++ / STM32 / Arduino</span>
-            </div>
-            <h3>Non-Blocking SPI Sensor &amp; ADC Driver Libraries</h3>
-            <p>Deterministic, state-machine-driven embedded C/C++ libraries including <code>MultiMAX6675</code> multi-channel SPI management and register-level <code>ADS1115</code> drivers for STM32.</p>
+            <h3>Project Title 02</h3>
+            <p>Project description goes here.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="bench" class="section">
+    <section id="engineering-notes" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">03 // Verification &amp; Prototyping</span>
-          <h2>Lab Bench &amp; Fabrication Stack</h2>
-        </div>
-        <div class="bench-table-wrap">
-          <table class="bench-table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Instrumentation &amp; Tooling</th>
-                <th>Primary Use</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="mono-cell">Time &amp; Frequency</td>
-                <td>Rigol DHO804 (12-bit DSO), UNI-T UTG962E 60 MHz AWG</td>
-                <td>Power-rail ripple, SPI timing, frequency response</td>
-              </tr>
-              <tr>
-                <td class="mono-cell">DC &amp; Component</td>
-                <td>Dual UNI-T UT161E+, FNIRSI LCR-ST1 / LCR-P1, Dual 60V/5A PSU</td>
-                <td>Precision DC verification, passive ESR/L/C characterization</td>
-              </tr>
-              <tr>
-                <td class="mono-cell">ECAD / MCAD</td>
-                <td>KiCad, Autodesk Fusion 360, VS Code (CMSIS / CMake)</td>
-                <td>Schematic/PCB layout, custom enclosures, firmware build</td>
-              </tr>
-              <tr>
-                <td class="mono-cell">Rapid Prototyping</td>
-                <td>Bambu Lab P1S (PETG / ASA), SMD Hot-Air &amp; USB-C Soldering</td>
-                <td>Functional fixtures, 0603/0402 assembly, field jigs</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section id="notes" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">04 // Technical Log</span>
-          <h2>Engineering Notes &amp; Posts</h2>
-          <p class="section-desc">Minimalist, schematic-first teardowns, measurement error budgets, and firmware notes.</p>
+          <span class="eyebrow">02 // Engineering Notes</span>
+          <h2>Engineering Notes</h2>
         </div>
         <div class="post-list">
           <a href="#" class="post-item">
-            <span class="post-date">2026-12</span>
-            <span class="post-title">Synthesizing Milliohm Calibration Standards with Paralleled 0.1% E96 Resistors</span>
+            <span class="post-date">YYYY-MM-DD</span>
+            <span class="post-title">Engineering Note Title 01</span>
             <span class="post-arrow">&rarr;</span>
           </a>
           <a href="#" class="post-item">
-            <span class="post-date">2026-09</span>
-            <span class="post-title">Designing Low-Noise Galvanically Isolated Supplies with SN6505B Push-Pull Drivers</span>
+            <span class="post-date">YYYY-MM-DD</span>
+            <span class="post-title">Engineering Note Title 02</span>
             <span class="post-arrow">&rarr;</span>
           </a>
           <a href="#" class="post-item">
-            <span class="post-date">2026-07</span>
-            <span class="post-title">Split-Rail (&plusmn;V) Li-Ion Battery Supply for Field Op-Amp &amp; AFE Bench Testing</span>
+            <span class="post-date">YYYY-MM-DD</span>
+            <span class="post-title">Engineering Note Title 03</span>
             <span class="post-arrow">&rarr;</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">03 // About</span>
+          <h2>About</h2>
+        </div>
+        <div class="about-block">
+          <p>
+            About text goes here.
+          </p>
         </div>
       </div>
     </section>
@@ -224,9 +112,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>Harbor Design Co.</strong> &mdash; Precision Test &amp; Measurement Engineering
-      </div>
+      <div>diehardmetalhead</div>
       <div class="footer-links">
         <a href="https://github.com/diehardmetalhead" target="_blank" rel="noopener">github.com/diehardmetalhead</a>
       </div>
