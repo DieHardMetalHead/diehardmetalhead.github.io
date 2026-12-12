@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <rect width="960" height="420" fill="#10151f"/>
+  <g stroke="#232d3f" stroke-width="1">
+    <line x1="80" y1="60" x2="80" y2="350"/>
+    <line x1="80" y1="350" x2="900" y2="350"/>
+    <line x1="80" y1="132" x2="900" y2="132" stroke-dasharray="4 4"/>
+    <line x1="80" y1="205" x2="900" y2="205" stroke-dasharray="4 4"/>
+    <line x1="80" y1="277" x2="900" y2="277" stroke-dasharray="4 4"/>
+  </g>
+  <polyline fill="none" stroke="#38bdf8" stroke-width="2.5"
+    points="80,290 160,265 240,275 320,210 400,220 480,150 560,165 640,115 720,130 800,95 880,105"/>
+  <text x="100" y="42" fill="#919eb2" font-family="monospace" font-size="14">PLACEHOLDER PLOT / PHOTO (replace with your own .png / .webp / .svg)</text>
+</svg>

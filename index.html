@@ -1,122 +1,75 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>diehardmetalhead.github.io</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css" />
-</head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#home" class="brand">
-        <span class="brand-mark"></span>
-        <span>diehardmetalhead</span>
+---
+layout: default
+title: Home
+---
+<section id="home" class="hero">
+  <div class="container">
+    <span class="eyebrow">00 // Home</span>
+    <h1>Main Headline</h1>
+    <p class="lead">
+      Introductory summary paragraph goes here. Edit this in <code>index.html</code>.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">Projects</a>
+      <a href="#engineering-notes" class="btn btn-secondary">Engineering Notes</a>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">01 // Projects</span>
+      <h2>Projects</h2>
+    </div>
+    <div class="cards-grid two-col">
+      {% assign sorted_projects = site.projects | sort: "date" | reverse %}
+      {% for project in sorted_projects %}
+      <a href="{{ project.url | relative_url }}" class="card project-card">
+        {% if project.thumbnail %}
+        <img src="{{ project.thumbnail | relative_url }}" alt="{{ project.title }}" class="card-thumb" />
+        {% endif %}
+        <div class="project-top">
+          {% if project.category %}<span class="badge">{{ project.category }}</span>{% endif %}
+          {% if project.spec %}<span class="mono-meta">{{ project.spec }}</span>{% endif %}
+        </div>
+        <h3>{{ project.title }}</h3>
+        {% if project.summary %}<p>{{ project.summary }}</p>{% endif %}
       </a>
-      <nav class="nav">
-        <a href="#home">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#engineering-notes">Engineering Notes</a>
-        <a href="#about">About</a>
-        <a href="https://github.com/diehardmetalhead" target="_blank" rel="noopener">GitHub ↗</a>
-      </nav>
+      {% endfor %}
     </div>
-  </header>
+  </div>
+</section>
 
-  <main>
-    <section id="home" class="hero">
-      <div class="container">
-        <span class="eyebrow">00 // Home</span>
-        <h1>Sloppy Wizardry</h1>
-        <p class="lead">
-          Some open hardware with documentation and a lot of will to fuck around and find out.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Projects</a>
-          <a href="#engineering-notes" class="btn btn-secondary">Engineering Notes</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">01 // Projects</span>
-          <h2>Projects</h2>
-        </div>
-        <div class="cards-grid two-col">
-          <article class="card">
-            <div class="project-top">
-              <span class="badge">Category</span>
-              <span class="mono-meta">Meta / Spec</span>
-            </div>
-            <h3>Project Title 01</h3>
-            <p>Project description goes here.</p>
-          </article>
-
-          <article class="card">
-            <div class="project-top">
-              <span class="badge">Category</span>
-              <span class="mono-meta">Meta / Spec</span>
-            </div>
-            <h3>Project Title 02</h3>
-            <p>Project description goes here.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="engineering-notes" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">02 // Engineering Notes</span>
-          <h2>Engineering Notes</h2>
-        </div>
-        <div class="post-list">
-          <a href="#" class="post-item">
-            <span class="post-date">YYYY-MM-DD</span>
-            <span class="post-title">Engineering Note Title 01</span>
-            <span class="post-arrow">&rarr;</span>
-          </a>
-          <a href="#" class="post-item">
-            <span class="post-date">YYYY-MM-DD</span>
-            <span class="post-title">Engineering Note Title 02</span>
-            <span class="post-arrow">&rarr;</span>
-          </a>
-          <a href="#" class="post-item">
-            <span class="post-date">YYYY-MM-DD</span>
-            <span class="post-title">Engineering Note Title 03</span>
-            <span class="post-arrow">&rarr;</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">03 // About</span>
-          <h2>About</h2>
-        </div>
-        <div class="about-block">
-          <p>
-            About text goes here.
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>diehardmetalhead</div>
-      <div class="footer-links">
-        <a href="https://github.com/diehardmetalhead" target="_blank" rel="noopener">github.com/diehardmetalhead</a>
-      </div>
+<section id="engineering-notes" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">02 // Engineering Notes</span>
+      <h2>Engineering Notes</h2>
     </div>
-  </footer>
-</body>
-</html>
+    <div class="post-list">
+      {% assign sorted_notes = site.notes | sort: "date" | reverse %}
+      {% for note in sorted_notes %}
+      <a href="{{ note.url | relative_url }}" class="post-item">
+        <span class="post-date">{{ note.date | date: "%Y-%m-%d" }}</span>
+        <span class="post-title">{{ note.title }}</span>
+        <span class="post-arrow">&rarr;</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">03 // About</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-block">
+      <p>
+        About text goes here. Edit this in <code>index.html</code>.
+      </p>
+    </div>
+  </div>
+</section>
